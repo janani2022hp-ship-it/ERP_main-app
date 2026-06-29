@@ -1,0 +1,3 @@
+INFO:     10.164.67.41:65093 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.164.67.41:65092 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     10.164.67.41:65105 - "POST /auth/login HTTP/1.1" 200 OK
